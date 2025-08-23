@@ -1,0 +1,189 @@
+2025-08-22 21:33:00,861 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-22 21:40:27,130 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-22 21:40:40,850 INFO: Saved screenshot as screenshot_20250822_214039.png
+2025-08-22 21:46:14,873 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-22 21:46:31,068 INFO: Opened tab: https://github.com/Kai-C-Clarke/K_Spk_Spec
+2025-08-22 21:51:10,125 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-22 21:51:10,244 INFO: Opened tab: https://github.com/Kai-C-Clarke/K_Spk_Spec
+2025-08-22 21:51:51,852 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-22 21:51:51,969 INFO: Opened tab: https://github.com/Kai-C-Clarke/K_Spk_Spec
+2025-08-22 21:57:44,606 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-22 21:58:02,754 INFO: Opened tab: https://docs.google.com/document/d/1aoHQNs_hmwuX_HTrNc90XvT1njdOFwUCHVDHacZeDCw/edit
+2025-08-23 15:57:08,327 INFO: Command Listener started. Watching inbox.txt for new commands...
+2025-08-23 15:57:33,960 INFO: Saved screenshot as screenshot_20250823_155732.png
+2025-08-23 15:58:05,237 INFO: OCR result from screenshot_20250823_155732.png:
+Code File Edit
+
+Selection View Go Run_ Terminal Window Help
+
+© Google Drive connectioncon xX a
+
+23 chatgpt.com/c/68a77bf4-da44-8326-99ba-69b6aeb99917
+
+£
+
+All Bookmarks
+
+ChatGPT &, Share
+
+The script then detects, parses, and acts on each command it finds there.
+
+How to Test the OCR Functionality
+
+1. Open inbox.txt (in the same directory as your script).
+2. Add the command:
+
+bash QO Copy @ Edit
+
+/screenshot
+
+(Script will save a screenshot as screenshot_YYYYMMDD_HHMMSS.png )
+
+3. After it runs, add the command:
+
+bash QO Copy @ Edit
+
+/ocr
+
+(Script will find the most recent screenshot and perform OCR on it)
+4. Check your actions. log and terminal for:
+¢ Confirmation of screenshot saved
+
+e Extracted text from the screenshot (if any text is visible in the image)
+
+Typical Usage Example
+e You (or Claude/Kai) append lines to inbox.txt :
+
+bash QO Copy @ Edit
+
+/open tab https: //github. com/Ka" | “-Clarke/K_spk_Spec
+
+/screenshot
+
+/ocr
+
++
+
+ChatGPT can make mistakes. Check important info. See Cookie Preferences.
+
+="00 05 D6HB80O88700 2: ():
+
+(©) ® ££ F Q
+ee 2 Search By 0s
+Restricted Mode is intended for safe code browsing. Trust this window to enable all features. Manage Learn More
+= inbox.txt X
+Users > jonstiles > Desktop > Al_Remote_Operator > scripts > = inbox.txt
+/screenshot
+2
+
+Sat 23 Aug 15:57
+
+—
+
+‘uments
+
+ocuments
+
+emote_Ope
+ator
+
+Digital
+)...$ History
+
+Spk_Spec
+
+0 12 FG
+2025-08-23 16:15:53,285 INFO: AI Remote Operator started. Watching inbox.txt for new commands...
+2025-08-23 16:15:53,286 INFO: Unrecognized command: /screenshot
+2025-08-23 16:15:56,375 INFO: OCR result from screenshot_20250823_155732.png:
+Code File Edit
+
+Selection View Go Run_ Terminal Window Help
+
+© Google Drive connectioncon xX a
+
+23 chatgpt.com/c/68a77bf4-da44-8326-99ba-69b6aeb99917
+
+£
+
+All Bookmarks
+
+ChatGPT &, Share
+
+The script then detects, parses, and acts on each command it finds there.
+
+How to Test the OCR Functionality
+
+1. Open inbox.txt (in the same directory as your script).
+2. Add the command:
+
+bash QO Copy @ Edit
+
+/screenshot
+
+(Script will save a screenshot as screenshot_YYYYMMDD_HHMMSS.png )
+
+3. After it runs, add the command:
+
+bash QO Copy @ Edit
+
+/ocr
+
+(Script will find the most recent screenshot and perform OCR on it)
+4. Check your actions. log and terminal for:
+¢ Confirmation of screenshot saved
+
+e Extracted text from the screenshot (if any text is visible in the image)
+
+Typical Usage Example
+e You (or Claude/Kai) append lines to inbox.txt :
+
+bash QO Copy @ Edit
+
+/open tab https: //github. com/Ka" | “-Clarke/K_spk_Spec
+
+/screenshot
+
+/ocr
+
++
+
+ChatGPT can make mistakes. Check important info. See Cookie Preferences.
+
+="00 05 D6HB80O88700 2: ():
+
+(©) ® ££ F Q
+ee 2 Search By 0s
+Restricted Mode is intended for safe code browsing. Trust this window to enable all features. Manage Learn More
+= inbox.txt X
+Users > jonstiles > Desktop > Al_Remote_Operator > scripts > = inbox.txt
+/screenshot
+2
+
+Sat 23 Aug 15:57
+
+—
+
+‘uments
+
+ocuments
+
+emote_Ope
+ator
+
+Digital
+)...$ History
+
+Spk_Spec
+
+0 12 FG
+2025-08-23 16:23:16,456 INFO: AI Remote Operator started. Watching inbox.txt for new commands...
+2025-08-23 16:23:18,084 INFO: Switched to desktop 2
+2025-08-23 16:23:18,205 INFO: Opened tab: https://www.bbc.co.uk/news on desktop2
+2025-08-23 16:23:23,490 INFO: Saved screenshot as screenshot_20250823_162321.png
+2025-08-23 16:23:24,813 INFO: Switched to desktop 1
+2025-08-23 16:23:24,917 INFO: Copied screenshot_20250823_162321.png to clipboard.
+2025-08-23 16:48:19,908 INFO: AI Webpage Operator started. Watching inbox.txt for new commands...
+2025-08-23 16:48:23,367 INFO: Opened tab: https://www.bbc.co.uk/news on desktop2
+2025-08-23 16:48:28,573 INFO: Saved screenshot as screenshot_20250823_164826.png
+2025-08-23 16:48:31,286 INFO: Copied screenshot_20250823_164826.png to clipboard.

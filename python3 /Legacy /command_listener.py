@@ -4,6 +4,9 @@ import webbrowser
 import logging
 import pyautogui
 from datetime import datetime
+import pytesseract
+from PIL import Image
+import glob
 
 # --- Setup logging ---
 logging.basicConfig(
@@ -37,7 +40,17 @@ def handle_screenshot():
         log_action(f"Failed to take screenshot: {e}")
 
 def handle_ocr():
-    log_action("OCR functionality not implemented yet (placeholder)")
+    # Find the most recent screenshot
+    screenshots = sorted(glob.glob("screenshot_*.png"))
+    if not screenshots:
+        log_action("No screenshots found for OCR.")
+        return
+    latest = screenshots[-1]
+    try:
+        text = pytesseract.image_to_string(Image.open(latest))
+        log_action(f"OCR result from {latest}:\n{text.strip()}")
+    except Exception as e:
+        log_action(f"Failed OCR on {latest}: {e}")
 
 def parse_and_execute(line):
     # /open tab [url]
